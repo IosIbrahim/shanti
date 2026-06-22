@@ -1,0 +1,57 @@
+class AppStrings {
+  static const sign_in = "sign_in";
+  static const user_name = "user_name";
+  static const password = "password";
+  static const login = "login";
+  static const welcome_back = "welcomeBack";
+  static const noRouteFound = "no_route_found";
+  static const String success = "success";
+  static const noInternetConnection = "no_internet_connection";
+  static const serverErrorOccurred = "server_error_occurred";
+  static const authenticationFailed = "authentication_failed";
+  static const connectionTimedOut = "connection_timed_out";
+  static const cacheError = "cache_error";
+  static const unexpectedError = "unexpected_error";
+  static const sessionExpired = "session_expired";
+  static const accessDenied = "access_denied";
+  static const requestFailedWithStatus = "request_failed_with_status";
+  static const String confirm_your_identity = "confirm_your_identity";
+  static const home = "home";
+  static const dashboard = "dashboard";
+  static const profile = "profile";
+  static const settings = "settings";
+
+  // Inpatient dashboard strings
+  static const primecareName = "primecare_name";
+  static const primecareTagline = "primecare_tagline";
+  static const inpatientTitle = "inpatient_title";
+  static const inpatientSubtitle = "inpatient_subtitle";
+  static const totalBeds = "total_beds";
+  static const wards = "wards";
+  static const critical = "critical";
+  static const icu = "icu";
+  static const bedOccupancy = "bed_occupancy";
+  static const keyMetrics = "key_metrics";
+  static const wardsOccupancy = "wards_occupancy";
+  static const occupancyPercentFull = "occupancy_percent_full";
+  static const occupied = "occupied";
+  static const vacant = "vacant";
+  static const occupancy = "occupancy";
+  static const generalWard = "general_ward";
+  static const pediatrics = "pediatrics";
+  static const cardiology = "cardiology";
+  static const icuBedStatus = "icu_bed_status";
+  static const busyBed = "busy_bed";
+  static const icuPercentBusy = "icu_percent_busy";
+  static const alos = "alos";
+  static const avgStayDays = "avg_stay_days";
+  static const bedTurnoverShort = "bed_turnover_short";
+  static const bedTurnover = "bed_turnover";
+  static const vsLastWeek = "vs_last_week";
+  static const kpiVsPeriod = "kpi_vs_period";
+  static const retry = "retry_again";
+  static const navHome = "nav_home";
+  static const navDashboard = "nav_dashboard";
+  static const navProfile = "nav_profile";
+  static const navSettings = "nav_settings";
+}
